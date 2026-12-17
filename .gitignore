@@ -1,0 +1,10 @@
+*.vcd
+*.vvp
+tb/vectors.txt
+__pycache__/
+output_files/
+db/
+incremental_db/
+*.qpf
+*.qsf
+librelane/runs/

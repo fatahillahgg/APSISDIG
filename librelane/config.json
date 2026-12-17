@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "motor_core",
+  "VERILOG_FILES": [
+    "dir::../src/pwm_core.sv",
+    "dir::../src/motor_fsm.sv",
+    "dir::../src/motor_core.sv"
+  ],
+  "USE_SLANG": true,
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 150, 150]
+}

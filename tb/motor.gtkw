@@ -1,0 +1,11 @@
+@28
+tb_motor_fsm.run
+tb_motor_fsm.dir_req
+@24
+tb_motor_fsm.target[6:0]
+@8024
+tb_motor_fsm.duty[6:0]
+@28
+tb_motor_fsm.dir
+@24
+tb_motor_fsm.state_o[2:0]

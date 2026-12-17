@@ -1,0 +1,16 @@
+VCD info: dumpfile golden.vcd opened for output.
+IDLE     -> RAMP     : 83 kali
+IDLE     -> DEADTIME : 16 kali
+RAMP     -> BRAKE    : 65 kali
+RAMP     -> RUN      : 73 kali
+RUN      -> BRAKE    : 28 kali
+RUN      -> RAMP     : 31 kali
+RUN      -> IDLE     : 13 kali
+BRAKE    -> RAMP     : 24 kali
+BRAKE    -> DEADTIME : 49 kali
+BRAKE    -> IDLE     : 20 kali
+DEADTIME -> IDLE     : 65 kali
+Clock dibandingkan : 47539
+Transisi teruji    : 11 / 11
+== SEMUA TES PASS ==
+tb_golden.sv:65: $finish called at 950791000 (1ps)

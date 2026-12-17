@@ -1,0 +1,18 @@
+VCD info: dumpfile pwm.vcd opened for output.
+PASS  duty 25 (lama)         high=0
+PASS  duty 25 (baru)         high=625
+PASS  duty 50 (lama)         high=625
+PASS  duty 50 (baru)         high=1250
+PASS  duty 75 (lama)         high=1250
+PASS  duty 75 (baru)         high=1875
+PASS  duty 100 (lama)        high=1875
+PASS  duty 100 (baru)        high=2500
+PASS  duty 127 (dibatasi) (lama) high=2500
+PASS  duty 127 (dibatasi) (baru) high=2500
+PASS  duty 0 (lama)          high=2500
+PASS  duty 0 (baru)          high=0
+PASS  duty 50 lagi (lama)    high=0
+PASS  duty 50 lagi (baru)    high=1250
+PASS  enable = 0             high=0
+== SEMUA TES PASS ==
+tb_pwm_core.sv:61: $finish called at 750060000 (1ps)

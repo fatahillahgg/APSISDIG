@@ -1,0 +1,14 @@
+VCD info: dumpfile motor.vcd opened for output.
+PASS  diam setelah reset       duty=0 dir=0
+PASS  soft-start ke 60%        duty=60 dir=0
+PASS  naik ke 90%              duty=90 dir=0
+PASS  turun ke 30%             duty=30 dir=0
+PASS  batas 100%               duty=100 dir=0
+PASS  ganti arah               duty=100 dir=1
+PASS  stop                     duty=0 dir=1
+PASS  start arah lain          duty=100 dir=0
+PASS  batal stop saat rem      duty=100 dir=0
+PASS  target 0                 duty=0 dir=0
+PASS  kelima state sudah dilewati
+== SEMUA TES PASS ==
+tb_motor_fsm.sv:63: $finish called at 200460000 (1ps)

@@ -1,0 +1,8 @@
+PASS  run=1 dir=0 HEX=7 PWM=7% DIR=0
+PASS  run=1 dir=0 HEX=60 PWM=60% DIR=0
+PASS  run=1 dir=0 HEX=99 PWM=99% DIR=0
+PASS  run=1 dir=0 HEX=100 PWM=100% DIR=0
+PASS  run=1 dir=1 HEX=45 PWM=45% DIR=1
+PASS  run=0 dir=1 HEX=0 PWM=0% DIR=1
+== SEMUA TES PASS ==
+tb_top.sv:62: $finish called at 252400000 (1ps)
